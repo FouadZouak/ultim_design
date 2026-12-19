@@ -1,0 +1,14 @@
+interface:
+  display_name: Design Ultime
+  short_description: Conçoit identités, interfaces et supports visuels
+  default_prompt: Utilise ce skill pour cadrer, concevoir, produire et évaluer un
+    design adapté à mon public et au support.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
