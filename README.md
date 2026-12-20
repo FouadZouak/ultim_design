@@ -2,7 +2,7 @@
 
 **A practical design skill for turning a business objective into a clear, distinctive, usable visual result.**
 
-Design Ultime supports brand identity, logos, sales presentations, documents, social graphics, web pages, SaaS interfaces, dashboards, illustration, image editing, and print production. It is built from a working synthesis of the 20 books and teaching materials listed below. It does not reproduce their pages, projects, templates, or exercises.
+Design Ultime supports brand identity, logos, sales presentations, documents, social graphics, web pages, SaaS interfaces, dashboards, illustration, image editing, and print production. It is built from a working synthesis of the 21 books and teaching materials listed below. It does not reproduce their pages, projects, templates, or exercises.
 
 ## What the skill does
 
@@ -13,6 +13,16 @@ Design Ultime supports brand identity, logos, sales presentations, documents, so
 5. Reviews clarity, accessibility, coherence, originality, and technical readiness; then delivers usable files or precise specifications.
 
 It includes focused references for color and perception, identity systems, typography and composition, web journeys, SaaS conversion, client briefs, vector work, Photoshop techniques, print color, and prepress. The workflow prioritizes the audience's understanding and the business outcome over decoration. Historical examples are treated as examples, and outdated software instructions or color psychology claims are flagged for verification.
+
+## New in version 2.0: SaaS and product UX
+
+The 21st source, *Art of UX* (2024), expands the original graphic design foundation into a product design workflow:
+
+- [SaaS product UX](references/ux-produit-saas.md): first value, onboarding, activation, retention, navigation, UX writing, role-specific interfaces and personalization.
+- [Reliability and accessibility](references/ux-fiabilite-et-accessibilite.md): empty/loading/error states, recovery, performance, keyboard and assistive technology, privacy and permissions.
+- [UX measurement and ROI](references/ux-mesure-et-roi.md): feedback, cohort analytics, task success, instrumentation, testing and attributable economic impact.
+
+The three modules include practical examples for quotation software, CRM, dashboards and spatial intelligence platforms. The original design references and their source attributions are preserved. Historical and illustrative claims are not treated as validated benchmarks.
 
 ## Use it
 
@@ -28,7 +38,7 @@ You can also access the [ChatGPT skill](https://chatgpt.com/skills?skill_id=6b26
 
 ## Reading library
 
-These are the **20 files supplied by the author of this repository**. The thumbnails are reduced previews of the supplied covers or opening pages for identification. Several PDF filenames differ from the actual titles inside; the table uses the verified title. The PDFs themselves are not distributed here.
+These are the **21 files supplied by the author of this repository**. The thumbnails are reduced previews of the supplied covers or opening pages for identification. Several PDF filenames differ from the actual titles inside; the table uses the verified title. The PDFs themselves are not distributed here.
 
 | Preview | Book or teaching material | Contribution to the skill |
 | --- | --- | --- |
@@ -52,6 +62,7 @@ These are the **20 files supplied by the author of this repository**. The thumbn
 | <img src="assets/book-covers/18-the-complete-graphic-designer-a-guide-to-understanding-graphics-and-vi.jpg" width="76" alt="The Complete Graphic Designer cover"> | **The Complete Graphic Designer: A Guide to Understanding Graphics and Visual Communication** by Ryan Hembree | Briefs, identity systems, brand architecture, packaging, and retail experiences. |
 | <img src="assets/book-covers/19-the-graphic-design-reference-and-specification-book-everything-graphic.jpg" width="76" alt="The Graphic Design Reference and Specification Book cover"> | **The Graphic Design Reference & Specification Book** by Poppy Evans and Aaris Sherin | Dimensions, grids, paper, binding, proofs, briefs, and UX specifications. |
 | <img src="assets/book-covers/20-what-is-graphic-design.jpg" width="76" alt="The Smashing Book 2 cover"> | **The Smashing Book 2** (Smashing Media) | Web and mobile design, sketches, prototypes, and e-commerce journeys. Supplied as `What Is Graphic Design .pdf`; its 2011 technical guidance requires checking. |
+| <img src="assets/book-covers/21-art-of-ux.jpg" width="76" alt="Art of UX Volume 1 cover"> | **Art of UX: How to Design Killer SaaS Products That Do Not Fail**, Vol. 1, by Tulasi Krishna Penumarthy (2024) | Onboarding, information architecture, UI, feedback, errors, performance, personalization, accessibility, security, analytics and design ROI. |
 
 More specific chapter and page pointers, along with the limitations of each source, are recorded in [`references/sources-et-evolution.md`](references/sources-et-evolution.md) and the topic references.
 

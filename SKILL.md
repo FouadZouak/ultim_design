@@ -1,6 +1,6 @@
 ---
 name: concevoir-design-impactant
-description: Concevoir, améliorer ou auditer un design visuel pour identité de marque, logo, présentation commerciale, document, publication sociale, page web, interface SaaS, dashboard, illustration et photographie. Utiliser lors de demandes de direction artistique, brief créatif, charte, maquette, hiérarchie visuelle, typographie, couleur, mise en page, Illustrator, Photoshop, retouche ou export de livrables visuels.
+description: Concevoir, améliorer ou auditer un design visuel pour identité de marque, logo, présentation commerciale, document, publication sociale, page web, interface SaaS, dashboard, illustration et photographie. Utiliser lors de demandes de direction artistique, brief créatif, charte, maquette, hiérarchie visuelle, typographie, couleur, mise en page, Illustrator, Photoshop, retouche ou export de livrables visuels. Utiliser aussi pour concevoir, auditer ou optimiser un produit SaaS, CRM, dashboard, onboarding, architecture de navigation, UX writing, accessibilité, états d’interface, adoption, analytics UX ou ROI du design.
 ---
 
 # Design Ultime
@@ -35,6 +35,10 @@ Transformer une intention business en visuel lisible, distinctif et prêt à êt
 - Pour une page de vente, un parcours mobile ou une interface de commerce: lire [parcours-web-et-prototypes.md](references/parcours-web-et-prototypes.md).
 - Pour formats, grilles, papier, plis, épreuves et contrôle de fabrication: lire [specifications-et-prepresse.md](references/specifications-et-prepresse.md).
 
+- Pour produit SaaS, CRM, application métier, activation, navigation et personnalisation: lire [ux-produit-saas.md](references/ux-produit-saas.md).
+- Pour états de paiement ou sauvegarde, erreurs, performance, accessibilité et confidentialité d’une interface: lire [ux-fiabilite-et-accessibilite.md](references/ux-fiabilite-et-accessibilite.md).
+- Pour mesurer l’adoption, le succès des tâches, les retours utilisateurs et le ROI: lire [ux-mesure-et-roi.md](references/ux-mesure-et-roi.md).
+
 ## Décisions pratiques
 
 - Privilégier le sens avant l'ornement. Chaque couleur, image ou effet doit soutenir le message ou l'usage.
@@ -50,3 +54,5 @@ Transformer une intention business en visuel lisible, distinctif et prêt à êt
 Le public comprend le message et l'action; les informations essentielles sont exactes; le style est cohérent; le texte est lisible dans le contexte réel; les images et droits sont contrôlés; le fichier livré s'ouvre, s'affiche et s'exporte correctement.
 
 Pour une revue approfondie, noter séparément sur 5: (1) adéquation au brief, (2) clarté et hiérarchie, (3) singularité pertinente, (4) cohérence entre supports, (5) qualité technique du fichier. Indiquer une preuve visible et une correction prioritaire pour toute note faible. Refuser une livraison si l'information est fausse, si l'action cruciale est inaccessible ou si le fichier final ne fonctionne pas, même lorsque l'apparence est réussie.
+
+Pour un produit interactif, définir le premier résultat utile et une tâche récurrente par rôle; vérifier les parcours, les états non nominaux, l’accessibilité et la reprise après erreur avant de juger l’apparence. Prévoir une mesure initiale et un critère de réussite adapté au produit; séparer les observations, hypothèses et résultats effectivement mesurés. Prioriser les défauts qui bloquent le travail, exposent les données ou font perdre une saisie.
